@@ -15,5 +15,6 @@ tools. Each file is a standard template ready to drop into a repository.
 
 ## Usage
 
-Copy the template into your repository root (or append to your global ignore)
-and commit. Validate with `git check-ignore` before submitting changes.
+Copy the template into your repository root, or append it to your global
+ignore. Then commit. Validate with `git check-ignore` before you submit
+changes.
