@@ -18,3 +18,9 @@ tools. Each file is a standard template ready to drop into a repository.
 Copy the template into your repository root, or append it to your global
 ignore. Then commit. Validate with `git check-ignore` before you submit
 changes.
+
+## Contribution
+
+Pull requests follow the org default template defined in
+[shikanime-labs/.github](https://github.com/shikanime-labs/.github/blob/main/.github/PULL_REQUEST_TEMPLATE.md).
+The repository carries no local template.
